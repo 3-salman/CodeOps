@@ -1,0 +1,15 @@
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\bin\Debug\net8.0\AddisEats.Exercises.exe
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\bin\Debug\net8.0\AddisEats.Exercises.deps.json
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\bin\Debug\net8.0\AddisEats.Exercises.runtimeconfig.json
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\bin\Debug\net8.0\AddisEats.Exercises.dll
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\bin\Debug\net8.0\AddisEats.Exercises.pdb
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\obj\Debug\net8.0\AddisEats.Exercises.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\obj\Debug\net8.0\AddisEats.Exercises.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\obj\Debug\net8.0\AddisEats.Exercises.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\obj\Debug\net8.0\AddisEats.Exercises.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\obj\Debug\net8.0\AddisEats.Exercises.sourcelink.json
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\obj\Debug\net8.0\AddisEats.Exercises.dll
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\obj\Debug\net8.0\refint\AddisEats.Exercises.dll
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\obj\Debug\net8.0\AddisEats.Exercises.pdb
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\obj\Debug\net8.0\AddisEats.Exercises.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day02\exercises\addiseats.exercises\obj\Debug\net8.0\ref\AddisEats.Exercises.dll
