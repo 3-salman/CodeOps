@@ -1,0 +1,5 @@
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day03\exercises\addiseats\obj\Debug\net8.0\AddisEats.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day03\exercises\addiseats\obj\Debug\net8.0\AddisEats.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day03\exercises\addiseats\obj\Debug\net8.0\AddisEats.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day03\exercises\addiseats\obj\Debug\net8.0\AddisEats.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\CodeOps\module-04-C#-.Net\days\day03\exercises\addiseats\obj\Debug\net8.0\AddisEats.sourcelink.json

@@ -1,0 +1,4 @@
+
+
+
+public class TenPercentDiscount : IDiscountPolicy { }
