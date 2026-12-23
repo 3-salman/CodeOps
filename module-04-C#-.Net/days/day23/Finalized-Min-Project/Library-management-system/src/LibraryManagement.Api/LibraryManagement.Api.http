@@ -1,0 +1,21 @@
+@LibraryManagement_HostAddress = http://localhost:5012
+
+### Health check
+GET {{LibraryManagement_HostAddress}}/health
+
+### Login (replace with your configured BootstrapAdmin credentials)
+POST {{LibraryManagement_HostAddress}}/api/v1/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@library.local",
+  "password": "YOUR_ADMIN_PASSWORD"
+}
+
+### List books (paste JWT token below)
+GET {{LibraryManagement_HostAddress}}/api/v1/books
+Authorization: Bearer YOUR_TOKEN
+
+### Summary report
+GET {{LibraryManagement_HostAddress}}/api/v1/reports/summary
+Authorization: Bearer YOUR_TOKEN

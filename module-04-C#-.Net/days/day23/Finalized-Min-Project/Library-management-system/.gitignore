@@ -1,0 +1,28 @@
+# .NET
+bin/
+obj/
+out/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+.workbuddy-ai/
+docs/
+
+# Secrets & local overrides
+appsettings.*.local.json
+*.pfx
+*.key
+secrets.json
+
+# Local file storage (MVP dev uploads)
+storage/
+uploads/
+
+# OS / Logs
+.DS_Store
+Thumbs.db
+logs/
+*.log

@@ -1,0 +1,39 @@
+databases:
+  - name: library-management-db
+    databaseName: library_management_prod
+    user: library_management_user
+    plan: free
+
+services:
+  - type: web
+    name: library-management-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ConnectionStrings__DefaultConnection
+        fromDatabase:
+          name: library-management-db
+          property: connectionString
+      - key: Jwt__SigningKey
+        generateValue: true
+      - key: BootstrapAdmin__Email
+        value: admin@library.local
+      - key: BootstrapAdmin__FullName
+        value: Library Administrator
+      - key: BootstrapAdmin__Password
+        sync: false
+      - key: Database__AutoMigrate
+        value: "true"
+      - key: Database__SeedOnStartup
+        value: "true"
+      - key: Database__SeedDemoData
+        value: "true"
+      - key: Swagger__Enabled
+        value: "true"
+      - key: Swagger__RedirectRootToSwagger
+        value: "true"
+      - key: HttpsRedirection__Enabled
+        value: "false"
